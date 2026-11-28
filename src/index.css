@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --color-canvas: #101317;
+  --color-panel: #161B21;
+  --color-elevated: #1C232B;
+  --color-border-subtle: #2A333D;
+  --color-text-primary: #E6EBF0;
+  --color-text-secondary: #9BA8B5;
+  --color-text-muted: #687786;
+  --color-accent-primary: #4B8DCA;
+  --color-accent-secondary: #52B8C5;
+}
+
+@layer base {
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: #101317;
+    color: #E6EBF0;
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 13px;
+    line-height: 18px;
+    overscroll-behavior: none;
+  }
+
+  * {
+    border-color: #2A333D;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle scrollbars for industrial data panels */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #101317;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2A333D;
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3B4754;
+}
+
+@media print {
+  aside,
+  header,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}

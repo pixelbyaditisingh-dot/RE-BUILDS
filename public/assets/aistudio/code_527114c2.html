@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-secondary-container": "#002f34", "on-secondary-fixed-variant": "#004f56", "surface-container-highest": "#323539", "surface-bright": "#36393e", "surface": "#111418", "on-tertiary-container": "#003120", "on-surface-variant": "#c1c7d1", "error-container": "#93000a", "surface-container": "#1d2024", "secondary-container": "#329eab", "secondary": "#72d5e2", "outline": "#8b919b", "surface-tint": "#9acbff", "on-primary-fixed": "#001d34", "inverse-surface": "#e1e2e8", "primary-fixed": "#d0e4ff", "on-secondary-fixed": "#001f23", "on-primary-fixed-variant": "#004a79", "on-background": "#e1e2e8", "outline-variant": "#414750", "inverse-on-surface": "#2e3135", "primary": "#9acbff", "surface-container-lowest": "#0b0e12", "on-error-container": "#ffdad6", "inverse-primary": "#0f629c", "primary-container": "#5495d3", "on-secondary": "#00363c", "surface-container-low": "#191c20", "surface-container-high": "#272a2e", "surface-variant": "#323539", "primary-fixed-dim": "#9acbff", "on-tertiary-fixed": "#002114", "on-error": "#690005", "on-primary": "#003355", "on-tertiary": "#003825", "secondary-fixed-dim": "#72d5e2", "on-surface": "#e1e2e8", "tertiary": "#45dfa4", "on-tertiary-fixed-variant": "#005137", "error": "#ffb4ab", "background": "#111418", "tertiary-container": "#00a574", "on-primary-container": "#002c4b", "secondary-fixed": "#90f1ff", "tertiary-fixed-dim": "#45dfa4", "tertiary-fixed": "#68fcbf", "surface-dim": "#111418" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "space-md": "0.5rem", "space-lg": "0.75rem", "space-sm": "0.25rem", "margin": "0.75rem", "space-xl": "1rem", "gutter": "0.5rem", "space-xs": "0.125rem" }, "fontFamily": { "body-md": ["Inter"], "code-md": ["JetBrains Mono"], "body-sm": ["Inter"], "label-caps": ["JetBrains Mono"], "code-lg": ["JetBrains Mono"], "headline-lg": ["Inter"], "headline-md": ["Inter"], "headline-xl": ["Inter"], "headline-sm": ["Inter"], "code-sm": ["JetBrains Mono"] }, "fontSize": { "body-md": ["13px", { "lineHeight": "18px", "letterSpacing": "0em", "fontWeight": "400" }], "code-md": ["12px", { "lineHeight": "16px", "letterSpacing": "-0.01em", "fontWeight": "500" }], "body-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "400" }], "label-caps": ["10px", { "lineHeight": "12px", "letterSpacing": "0.08em", "fontWeight": "600" }], "code-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "-0.02em", "fontWeight": "500" }], "headline-lg": ["20px", { "lineHeight": "26px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "headline-md": ["15px", { "lineHeight": "20px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "headline-xl": ["28px", { "lineHeight": "34px", "letterSpacing": "-0.02em", "fontWeight": "600" }], "headline-sm": ["13px", { "lineHeight": "18px", "letterSpacing": "0em", "fontWeight": "600" }], "code-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "500" }] } } } };</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container"><aside class="fixed left-0 top-0 h-screen w-60 bg-surface-container-lowest z-50 flex flex-col justify-between select-none"><div class="flex flex-col"><div class="h-[52px] px-space-lg flex items-center justify-between bg-surface-container-low"><div class="flex items-center gap-space-sm overflow-hidden"><img alt="RE:BUILD Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCx-JA5U7MgVyt-9FTXTZGQ8EocFSQvZc-evmjOrU2N-frEeoIHdHN2vYnA5udGx5CsEwnHUk6VgwrdZ3fDyNcmuEKmEDFVc29Zg2FkrChMMxqQ9omCUeHhFJQ2GMcXs3erXpxAUFcJHU34fqojHAxgJy78ZrtXvJ7iRffhS6aqEgrr0c3Xkm35EuiPCdlWnjlFHNJPpzuvgfzGTdeQk31eBZK6wsn5v3Besh5d4gczuw"/><div class="flex flex-col min-w-0"><span class="font-headline-sm text-headline-sm text-on-surface font-bold tracking-tight truncate">RE:BUILD</span><span class="font-code-sm text-code-sm text-outline truncate">ENG INTELLIGENCE</span></div></div><span class="font-code-sm text-code-sm px-space-sm py-space-xs rounded bg-surface-container-highest text-secondary border border-outline-variant font-medium">v2.4.1</span></div><div class="p-space-sm bg-surface-container-lowest"><div class="w-full p-space-sm rounded bg-surface-container-low hover:bg-surface-container transition-colors flex items-center justify-between cursor-pointer"><div class="flex flex-col min-w-0 pr-space-xs"><span class="font-label-caps text-label-caps text-outline uppercase truncate">Active Facility</span><span class="font-code-sm text-code-sm text-on-surface font-medium truncate">E-Actuator R&amp;D [Aero]</span></div><span class="material-symbols-outlined text-outline text-[16px]">unfold_more</span></div></div><div class="overflow-y-auto px-space-sm py-space-xs space-y-space-md"><nav class="flex flex-col space-y-space-md" data-active-classes="bg-surface-container-high text-primary font-medium shadow-[inset_2px_0_0_0_#9acbff]"><div class="flex flex-col space-y-space-xs"><span class="px-space-md py-space-xs font-label-caps text-label-caps text-outline uppercase tracking-wider">Core</span><a class="flex items-center gap-space-md px-space-md py-space-xs rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="overview" href="#"><span class="material-symbols-outlined text-[16px]">dashboard</span><span class="font-body-sm text-body-sm flex-1 truncate">Overview</span></a><a class="flex items-center gap-space-md px-space-md py-space-xs rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="projects" href="#"><span class="material-symbols-outlined text-[16px]">folder_special</span><span class="font-body-sm text-body-sm flex-1 truncate">Projects</span></a></div><div class="flex flex-col space-y-space-xs"><span class="px-space-md py-space-xs font-label-caps text-label-caps text-outline uppercase tracking-wider">Intelligence</span><a class="flex items-center justify-between px-space-md py-space-xs rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="research-intelligence" href="#"><div class="flex items-center gap-space-md min-w-0"><span class="material-symbols-outlined text-[16px]">menu_book</span><span class="font-body-sm text-body-sm truncate">Research Intel</span></div><span class="font-code-sm text-code-sm px-space-xs py-0 rounded bg-secondary-container/30 text-secondary font-medium">42</span></a><a class="flex items-center gap-space-md px-space-md py-space-xs rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="system-analysis" href="#"><span class="material-symbols-outlined text-[16px]">memory</span><span class="font-body-sm text-body-sm flex-1 truncate">System Analysis</span></a><a class="flex items-center gap-space-md px-space-md py-space-xs rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="engineering-architecture" href="#"><span class="material-symbols-outlined text-[16px]">account_tree</span><span class="font-body-sm text-body-sm flex-1 truncate">Architecture</span></a></div><div class="flex flex-col space-y-space-xs"><span class="px-space-md py-space-xs font-label-caps text-label-caps text-outline uppercase tracking-wider">Development &amp; CAD</span><a aria-current="page" class="flex items-center gap-space-md px-space-md py-space-xs rounded transition-colors bg-surface-container-high text-primary font-medium shadow-[inset_2px_0_0_0_#9acbff]" data-path="components-and-cost" href="#"><span class="material-symbols-outlined text-[16px]">inventory_2</span><span class="font-body-sm text-body-sm flex-1 truncate">Components &amp; Cost</span></a><a class="flex items-center gap-space-md px-space-md py-space-xs rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="design-refinement" href="#"><span class="material-symbols-outlined text-[16px]">tune</span><span class="font-body-sm text-body-sm flex-1 truncate">Design Refinement</span></a><a class="flex items-center gap-space-md px-space-md py-space-xs rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="reports-and-export" href="#"><span class="material-symbols-outlined text-[16px]">picture_as_pdf</span><span class="font-body-sm text-body-sm flex-1 truncate">Reports &amp; Export</span></a></div><div class="flex flex-col space-y-space-xs"><span class="px-space-md py-space-xs font-label-caps text-label-caps text-outline uppercase tracking-wider">System</span><a class="flex items-center gap-space-md px-space-md py-space-xs rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="settings" href="#"><span class="material-symbols-outlined text-[16px]">settings</span><span class="font-body-sm text-body-sm flex-1 truncate">Settings</span></a></div></nav></div></div><div class="p-space-sm bg-surface-container-lowest flex flex-col gap-space-xs"><div class="p-space-sm rounded bg-surface-container-low flex flex-col gap-space-xs"><div class="flex items-center justify-between font-code-sm text-code-sm"><span class="flex items-center gap-space-xs text-outline"><span class="w-1.5 h-1.5 rounded-full bg-tertiary animate-pulse"></span>Telemetry Latency</span><span class="text-tertiary">14ms</span></div><div class="flex items-center justify-between font-code-sm text-code-sm"><span class="flex items-center gap-space-xs text-outline"><span class="material-symbols-outlined text-[12px]">shield</span>Evidence Vault</span><span class="text-on-surface font-medium">1.4 GB</span></div></div><div class="pt-space-xs px-space-sm flex items-center justify-between"><div class="flex items-center gap-space-sm min-w-0"><div class="w-7 h-7 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[16px]">person</span></div><div class="flex flex-col min-w-0"><span class="font-headline-sm text-headline-sm text-on-surface font-medium leading-none truncate">Dr. K. Vance</span><span class="font-code-sm text-code-sm text-outline truncate leading-tight">R&amp;D Lead</span></div></div><button class="text-outline hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[16px]">logout</span></button></div></div></aside><div class="pl-60 min-h-screen flex flex-col bg-surface"><header class="fixed top-0 left-60 right-0 h-[52px] bg-surface-container-lowest/90 backdrop-blur-md z-40 px-space-lg flex items-center justify-between shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex items-center gap-space-lg min-w-0"><div class="flex items-center gap-space-xs font-code-sm text-code-sm text-outline truncate"><span class="hover:text-on-surface cursor-pointer transition-colors">PROJECTS</span><span class="text-outline-variant">/</span><span class="hover:text-on-surface cursor-pointer text-on-surface transition-colors truncate">PRJ-842: ACTUATOR</span><span class="text-outline-variant">/</span><span class="text-primary font-medium truncate">SYSTEM ANALYSIS</span></div><div class="hidden xl:flex items-center gap-space-xs px-space-md py-space-xs rounded bg-surface-container-low"><span class="w-1.5 h-1.5 rounded-full bg-secondary-fixed-dim"></span><span class="font-label-caps text-label-caps text-secondary-fixed-dim tracking-wider uppercase truncate">PRE-DECISIONAL R&amp;D INTELLIGENCE — NOT CERTIFIED PE STAMP</span></div></div><div class="flex items-center gap-space-md shrink-0"><button class="h-8 px-space-md rounded bg-surface-container-low hover:bg-surface-container flex items-center gap-space-md text-outline hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[16px]">search</span><span class="font-code-sm text-code-sm hidden md:inline">Search Evidence...</span><kbd class="px-space-xs py-0 rounded bg-surface-container-high font-code-sm text-code-sm text-on-surface-variant">⌘K</kbd></button><button class="h-8 px-space-md rounded bg-primary text-on-primary font-headline-sm text-headline-sm font-semibold hover:bg-primary-fixed-dim transition-colors flex items-center gap-space-xs" type="button"><span class="material-symbols-outlined text-[16px]">download</span><span class="hidden lg:inline">Export Bundle</span></button><div class="flex items-center gap-space-xs"><button class="w-8 h-8 rounded bg-surface-container-low hover:bg-surface-container flex items-center justify-center text-outline hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">feed</span></button><button class="w-8 h-8 rounded bg-surface-container-low hover:bg-surface-container flex items-center justify-center text-outline hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">help_outline</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-[52px] bg-surface flex-1 flex flex-col"><div class="flex flex-col w-full p-space-lg space-y-gutter">
+<!-- TOP SUMMARY & OPERATIONAL METRIC BANNER -->
+<section class="w-full bg-surface-container-low rounded-lg p-space-lg flex flex-col xl:flex-row items-stretch xl:items-center justify-between gap-space-lg shadow-sm"><div class="flex flex-wrap items-center gap-space-xl"><div class="flex flex-col bg-surface-container px-space-lg py-space-sm rounded"><div class="flex items-center justify-between gap-space-sm"><span class="font-label-caps text-label-caps text-outline uppercase tracking-wider flex items-center gap-space-xs"><span class="material-symbols-outlined text-[14px] text-primary">pie_chart</span>Total Unit BOM</span><span class="px-space-xs py-0 rounded bg-secondary-container/20 text-secondary font-code-sm text-[10px] font-bold">[ESTIMATE]</span></div><div class="flex items-baseline gap-space-xs mt-space-xs"><span class="font-code-lg text-headline-lg font-bold text-on-surface tracking-tight">$482.50</span><span class="font-code-sm text-code-sm text-outline">/ unit</span></div><span class="font-code-sm text-code-sm text-on-surface-variant mt-0.5">@ 1,000 units/yr volume • Demo Model</span></div><div class="flex flex-col bg-surface-container px-space-lg py-space-sm rounded"><div class="flex items-center justify-between gap-space-sm"><span class="font-label-caps text-label-caps text-outline uppercase tracking-wider flex items-center gap-space-xs"><span class="material-symbols-outlined text-[14px] text-secondary">precision_manufacturing</span>Tooling &amp; NRE</span><span class="px-space-xs py-0 rounded bg-tertiary/10 text-tertiary font-code-sm text-[10px] font-bold">[EVIDENCE]</span></div><div class="flex items-baseline gap-space-xs mt-space-xs"><span class="font-code-lg text-headline-lg font-bold text-on-surface tracking-tight">$38,400</span><span class="font-code-sm text-code-sm text-outline">CAPEX</span></div><span class="font-code-sm text-code-sm text-on-surface-variant mt-0.5">Hard tooling &amp; fixtures amortized</span></div><div class="flex flex-col bg-surface-container px-space-lg py-space-sm rounded"><div class="flex items-center justify-between gap-space-sm"><span class="font-label-caps text-label-caps text-outline uppercase tracking-wider flex items-center gap-space-xs"><span class="material-symbols-outlined text-[14px] text-tertiary">check_circle</span>Cost Ceiling Status</span><span class="px-space-xs py-0 rounded bg-secondary-container/20 text-secondary font-code-sm text-[10px] font-bold">[INFERENCE]</span></div><div class="flex items-center gap-space-sm mt-space-xs"><span class="px-space-xs py-0.5 rounded bg-tertiary/10 text-tertiary font-code-md text-code-md font-bold tracking-tight">-4.8% ($23.20 delta)</span><span class="font-label-caps text-label-caps text-tertiary uppercase font-semibold">Under Ceiling</span></div><span class="font-code-sm text-code-sm text-outline mt-0.5">Target Cap: $500.00 / unit</span></div><div class="flex flex-col bg-surface-container px-space-lg py-space-sm rounded"><div class="flex items-center justify-between gap-space-sm"><span class="font-label-caps text-label-caps text-outline uppercase tracking-wider flex items-center gap-space-xs"><span class="material-symbols-outlined text-[14px] text-secondary-fixed">verified</span>Dossier Verification</span><span class="px-space-xs py-0 rounded bg-error-container/30 text-error font-code-sm text-[10px] font-bold">PENDING VALIDATION</span></div><div class="flex items-center gap-space-xs mt-space-xs"><span class="font-headline-sm text-headline-sm text-on-surface font-semibold">Dossier Rev 1.4</span><span class="px-space-xs py-0 rounded bg-surface-container-highest text-outline font-code-sm text-code-sm">PRE-DECISIONAL</span></div><span class="font-code-sm text-code-sm text-secondary-fixed-dim mt-0.5">Requires PE Sign-off • R&amp;D Estimate</span></div></div><div class="flex items-center gap-space-sm self-end xl:self-center"><button class="h-9 px-space-lg rounded bg-primary text-on-primary font-headline-sm text-headline-sm font-semibold hover:bg-primary-fixed-dim transition-colors flex items-center gap-space-sm shadow-md active:scale-[0.99]" id="downloadBundleBtn" type="button"><span class="material-symbols-outlined text-[18px]">file_download</span><span>Download Dossier (.PDF + STEP + CSV)</span></button></div></section>
+<!-- TWO BALANCED COLUMNS (55% / 45%) -->
+<div class="grid grid-cols-1 xl:grid-cols-12 gap-gutter w-full">
+<!-- LEFT COLUMN: Multi-Tier BOM & Parametric Cost Analysis (7 of 12 cols = 58.3%) -->
+<section class="xl:col-span-7 flex flex-col space-y-gutter">
+<!-- BOM Table Container -->
+<div class="bg-surface-container-low rounded-lg p-space-md flex flex-col space-y-space-md">
+<!-- Subheader & Filter Strip -->
+<div class="flex flex-wrap items-center justify-between gap-space-sm pb-space-xs">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">account_tree</span>
+<div class="flex flex-col">
+<h2 class="font-headline-md text-headline-md text-on-surface font-semibold tracking-tight">Multi-Tier Bill of Materials &amp; Cost Schedule</h2>
+<span class="font-code-sm text-code-sm text-outline">Assembly ASSY-842-P1 • 14 Line Items • Production Tier-1</span>
+</div>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="font-label-caps text-label-caps text-outline uppercase">Currency:</span>
+<span class="font-code-sm text-code-sm text-on-surface bg-surface-container px-space-xs py-0.5 rounded">USD ($)</span>
+<div class="flex items-center bg-surface-container rounded p-0.5 ml-space-xs">
+<button class="px-space-sm py-0.5 rounded bg-surface-container-high text-primary font-code-sm text-code-sm font-medium">BOM Tree</button>
+<button class="px-space-sm py-0.5 rounded text-outline hover:text-on-surface font-code-sm text-code-sm">Flat List</button>
+</div>
+</div>
+</div>
+<!-- BOM Data Table -->
+<div class="overflow-x-auto rounded bg-surface-container-lowest">
+<table class="w-full text-left border-collapse select-none"><thead><tr class="bg-surface-container-high text-outline font-label-caps text-label-caps uppercase tracking-wider"><th class="py-space-md px-space-md text-[11px]">Item / P/N / Description</th><th class="py-space-md px-space-sm text-[11px]">Category</th><th class="py-space-md px-space-sm text-[11px]">Material &amp; Specification</th><th class="py-space-md px-space-sm text-right text-[11px]">Qty</th><th class="py-space-md px-space-sm text-right text-[11px]">Direct Mat</th><th class="py-space-md px-space-sm text-right text-[11px]">Process</th><th class="py-space-md px-space-sm text-center text-[11px]">Epistemic Tier</th><th class="py-space-md px-space-md text-center text-[11px]">Supply Risk</th></tr></thead><tbody class="divide-y divide-surface-container-high/40"><tr class="bg-surface-container-high/60 font-medium text-on-surface"><td class="py-space-sm px-space-md flex items-center gap-space-xs text-secondary font-bold text-headline-sm" colspan="8"><span class="material-symbols-outlined text-[16px]">expand_more</span>SUB-01: Planetary Reduction Stage (3.8:1 Carrier Sub-Assembly)</td></tr><tr class="hover:bg-surface-container transition-colors group"><td class="py-space-sm px-space-md pl-space-xl"><div class="flex flex-col"><span class="text-on-surface font-semibold text-body-md group-hover:text-primary text-[14px]">Sun Gear Shaft</span><span class="text-outline font-mono text-[12px]">P/N: 842-GEAR-001</span></div></td><td class="py-space-sm px-space-sm text-on-surface-variant font-body-md text-[13px]">Machined / Hob</td><td class="py-space-sm px-space-sm text-on-surface font-mono text-[13px]">17-4 PH H900 Stainless</td><td class="py-space-sm px-space-sm text-right text-on-surface font-semibold font-mono text-[13px]">1</td><td class="py-space-sm px-space-sm text-right text-on-surface font-mono font-medium text-[13px]">$22.40</td><td class="py-space-sm px-space-sm text-right text-on-surface font-mono font-medium text-[13px]">$34.10</td><td class="py-space-sm px-space-sm text-center"><span class="px-space-xs py-0.5 rounded bg-tertiary/10 text-tertiary font-mono text-[11px] font-bold block">[EVIDENCE]</span><span class="text-outline text-[10px] block font-mono mt-0.5">Supplier Quote Q4</span></td><td class="py-space-sm px-space-md text-center"><span class="px-space-xs py-0.5 rounded bg-tertiary/10 text-tertiary font-label-caps text-label-caps uppercase">Low</span></td></tr><tr class="hover:bg-surface-container transition-colors group"><td class="py-space-sm px-space-md pl-space-xl"><div class="flex flex-col"><span class="text-on-surface font-semibold text-body-md group-hover:text-primary text-[14px]">Planetary Pinions (T=24)</span><span class="text-outline font-mono text-[12px]">P/N: 842-GEAR-002</span></div></td><td class="py-space-sm px-space-sm text-on-surface-variant font-body-sm text-[13px]">Machined / Hob</td><td class="py-space-sm px-space-sm text-on-surface font-mono text-[13px]">AISI 9310 Carburized</td><td class="py-space-sm px-space-sm text-right text-on-surface font-semibold font-mono text-[13px]">3</td><td class="py-space-sm px-space-sm text-right text-on-surface font-mono font-medium text-[13px]">$31.50</td><td class="py-space-sm px-space-sm text-right text-on-surface font-mono font-medium text-[13px]">$48.00</td><td class="py-space-sm px-space-sm text-center"><span class="px-space-xs py-0.5 rounded bg-tertiary/10 text-tertiary font-mono text-[11px] font-bold block">[EVIDENCE]</span><span class="text-outline text-[10px] block font-mono mt-0.5">MFR Drawing Rev B</span></td><td class="py-space-sm px-space-md text-center"><span class="px-space-xs py-0.5 rounded bg-tertiary/10 text-tertiary font-label-caps text-label-caps uppercase">Low</span></td></tr><tr class="hover:bg-surface-container transition-colors group"><td class="py-space-sm px-space-md pl-space-xl"><div class="flex flex-col"><span class="text-on-surface font-semibold text-body-md group-hover:text-primary text-[14px]">Internal Ring Gear Housing</span><span class="text-outline font-mono text-[12px]">P/N: 842-HSG-003</span></div></td><td class="py-space-sm px-space-sm text-on-surface-variant font-body-sm text-[13px]">5-Axis Milling</td><td class="py-space-sm px-space-sm text-on-surface font-mono text-[13px]">Al 7075-T651 Anodized</td><td class="py-space-sm px-space-sm text-right text-on-surface font-semibold font-mono text-[13px]">1</td><td class="py-space-sm px-space-sm text-right text-on-surface font-mono font-medium text-[13px]">$38.80</td><td class="py-space-sm px-space-sm text-right text-on-surface font-mono font-medium text-[13px]">$56.20</td><td class="py-space-sm px-space-sm text-center"><span class="px-space-xs py-0.5 rounded bg-secondary-container/20 text-secondary font-mono text-[11px] font-bold block">[ESTIMATE]</span><span class="text-outline text-[10px] block font-mono mt-0.5">CAM Cycle Est.</span></td><td class="py-space-sm px-space-md text-center"><span class="px-space-xs py-0.5 rounded bg-tertiary/10 text-tertiary font-label-caps text-label-caps uppercase">Low</span></td></tr><tr class="bg-surface-container-high/60 font-medium text-on-surface"><td class="py-space-sm px-space-md flex items-center gap-space-xs text-secondary font-bold text-headline-sm" colspan="8"><span class="material-symbols-outlined text-[16px]">expand_more</span>SUB-02: Electromagnetic Torque Core &amp; Winding Array</td></tr><tr class="hover:bg-surface-container transition-colors group bg-surface-container/20"><td class="py-space-sm px-space-md pl-space-xl"><div class="flex flex-col"><span class="text-on-surface font-semibold text-body-md group-hover:text-primary text-[14px]">NdFeB Segmented Magnets</span><span class="text-outline font-mono text-[12px]">P/N: 842-MAG-018</span></div></td><td class="py-space-sm px-space-sm text-on-surface-variant font-body-sm text-[13px]">Sintered SMR</td><td class="py-space-sm px-space-sm text-on-surface font-mono text-[13px]">N48SH (Dy-Doped)</td><td class="py-space-sm px-space-sm text-right text-on-surface font-semibold font-mono text-[13px]">16</td><td class="py-space-sm px-space-sm text-right text-on-surface font-mono font-medium text-[13px]">$64.20</td><td class="py-space-sm px-space-sm text-right text-on-surface font-mono font-medium text-[13px]">$14.50</td><td class="py-space-sm px-space-sm text-center"><span class="px-space-xs py-0.5 rounded bg-error-container/30 text-error font-mono text-[11px] font-bold block">[AI-PROPOSED]</span><span class="text-outline text-[10px] block font-mono mt-0.5">Secondary Sourcing</span></td><td class="py-space-sm px-space-md text-center"><span class="px-space-xs py-0.5 rounded bg-error-container/40 text-error font-label-caps text-label-caps uppercase font-bold flex items-center justify-center gap-0.5"><span class="w-1.5 h-1.5 rounded-full bg-error animate-ping"></span>High Vol</span></td></tr><tr class="hover:bg-surface-container transition-colors group"><td class="py-space-sm px-space-md pl-space-xl"><div class="flex flex-col"><span class="text-on-surface font-semibold text-body-md group-hover:text-primary text-[14px]">Silicon Steel Stator Stack</span><span class="text-outline font-mono text-[12px]">P/N: 842-STAT-009</span></div></td><td class="py-space-sm px-space-sm text-on-surface-variant font-body-sm text-[13px]">Precision Stamping</td><td class="py-space-sm px-space-sm text-on-surface font-mono text-[13px]">0.20mm NO20 Hi-Perm</td><td class="py-space-sm px-space-sm text-right text-on-surface font-semibold font-mono text-[13px]">1</td><td class="py-space-sm px-space-sm text-right text-on-surface font-mono font-medium text-[13px]">$18.90</td><td class="py-space-sm px-space-sm text-right text-on-surface font-mono font-medium text-[13px]">$22.30</td><td class="py-space-sm px-space-sm text-center"><span class="px-space-xs py-0.5 rounded bg-tertiary/10 text-tertiary font-mono text-[11px] font-bold block">[EVIDENCE]</span><span class="text-outline text-[10px] block font-mono mt-0.5">Die Vendor RFQ</span></td><td class="py-space-sm px-space-md text-center"><span class="px-space-xs py-0.5 rounded bg-tertiary/10 text-tertiary font-label-caps text-label-caps uppercase">Low</span></td></tr><tr class="hover:bg-surface-container transition-colors group"><td class="py-space-sm px-space-md pl-space-xl"><div class="flex flex-col"><span class="text-on-surface font-semibold text-body-md group-hover:text-primary text-[14px]">Hairpin Magnet Wire Array</span><span class="text-outline font-mono text-[12px]">P/N: 842-COIL-012</span></div></td><td class="py-space-sm px-space-sm text-on-surface-variant font-body-sm text-[13px]">Automated Winding</td><td class="py-space-sm px-space-sm text-on-surface font-mono text-[13px]">Class 200°C OFHC Cu</td><td class="py-space-sm px-space-sm text-right text-on-surface font-semibold font-mono text-[13px]">1</td><td class="py-space-sm px-space-sm text-right text-on-surface font-mono font-medium text-[13px]">$16.20</td><td class="py-space-sm px-space-sm text-right text-on-surface font-mono font-medium text-[13px]">$18.80</td><td class="py-space-sm px-space-sm text-center"><span class="px-space-xs py-0.5 rounded bg-secondary-container/20 text-secondary font-mono text-[11px] font-bold block">[INFERENCE]</span><span class="text-outline text-[10px] block font-mono mt-0.5">Cycle Model (2.4h)</span></td><td class="py-space-sm px-space-md text-center"><span class="px-space-xs py-0.5 rounded bg-tertiary/10 text-tertiary font-label-caps text-label-caps uppercase">Low</span></td></tr><tr class="bg-surface-container-high/60 font-medium text-on-surface"><td class="py-space-sm px-space-md flex items-center gap-space-xs text-secondary font-bold text-headline-sm" colspan="8"><span class="material-symbols-outlined text-[16px]">expand_more</span>SUB-03: Power Electronics &amp; SMR Optical Feedback</td></tr><tr class="hover:bg-surface-container transition-colors group"><td class="py-space-sm px-space-md pl-space-xl"><div class="flex flex-col"><span class="text-on-surface font-semibold text-body-md group-hover:text-primary text-[14px]">GaN/SiC Integrated Inverter</span><span class="text-outline font-mono text-[12px]">P/N: 842-PCBA-004</span></div></td><td class="py-space-sm px-space-sm text-on-surface-variant font-body-sm text-[13px]">PCBA SMT Pick/Place</td><td class="py-space-sm px-space-sm text-on-surface font-mono text-[13px]">FR4 6-Layer Heavy Cu (3oz)</td><td class="py-space-sm px-space-sm text-right text-on-surface font-semibold font-mono text-[13px]">1</td><td class="py-space-sm px-space-sm text-right text-on-surface font-mono font-medium text-[13px]">$41.00</td><td class="py-space-sm px-space-sm text-right text-on-surface font-mono font-medium text-[13px]">$27.50</td><td class="py-space-sm px-space-sm text-center"><span class="px-space-xs py-0.5 rounded bg-tertiary/10 text-tertiary font-mono text-[11px] font-bold block">[EVIDENCE]</span><span class="text-outline text-[10px] block font-mono mt-0.5">PCBA House Quotation</span></td><td class="py-space-sm px-space-md text-center"><span class="px-space-xs py-0.5 rounded bg-secondary-container/20 text-secondary font-label-caps text-label-caps uppercase">Moderate</span></td></tr><tr class="hover:bg-surface-container transition-colors group"><td class="py-space-sm px-space-md pl-space-xl"><div class="flex flex-col"><span class="text-on-surface font-semibold text-body-md group-hover:text-primary text-[14px]">19-bit Absolute Encoder Kit</span><span class="text-outline font-mono text-[12px]">P/N: 842-SENS-007</span></div></td><td class="py-space-sm px-space-sm text-on-surface-variant font-body-sm text-[13px]">COTS Sensor Assy</td><td class="py-space-sm px-space-sm text-on-surface font-mono text-[13px]">BiSS-C Optical Disk</td><td class="py-space-sm px-space-sm text-right text-on-surface font-semibold font-mono text-[13px]">1</td><td class="py-space-sm px-space-sm text-right text-on-surface font-mono font-medium text-[13px]">$32.00</td><td class="py-space-sm px-space-sm text-right text-on-surface font-mono font-medium text-[13px]">$4.50</td><td class="py-space-sm px-space-sm text-center"><span class="px-space-xs py-0.5 rounded bg-tertiary/10 text-tertiary font-mono text-[11px] font-bold block">[EVIDENCE]</span><span class="text-outline text-[10px] block font-mono mt-0.5">Distributor Catalog</span></td><td class="py-space-sm px-space-md text-center"><span class="px-space-xs py-0.5 rounded bg-tertiary/10 text-tertiary font-label-caps text-label-caps uppercase">Low</span></td></tr><tr class="bg-surface-container-high/60 font-medium text-on-surface"><td class="py-space-sm px-space-md flex items-center gap-space-xs text-secondary font-bold text-headline-sm" colspan="8"><span class="material-symbols-outlined text-[16px]">expand_more</span>SUB-04: Bearings, Hardware &amp; Environmental Sealing</td></tr><tr class="hover:bg-surface-container transition-colors group"><td class="py-space-sm px-space-md pl-space-xl"><div class="flex flex-col"><span class="text-on-surface font-semibold text-body-md group-hover:text-primary text-[14px]">Angular Ceramic Duplex Bearings</span><span class="text-outline font-mono text-[12px]">P/N: 842-BRG-7006</span></div></td><td class="py-space-sm px-space-sm text-on-surface-variant font-body-sm text-[13px]">Precision Grinding</td><td class="py-space-sm px-space-sm text-on-surface font-mono text-[13px]">Si3N4 / 52100 Steel</td><td class="py-space-sm px-space-sm text-right text-on-surface font-semibold font-mono text-[13px]">2</td><td class="py-space-sm px-space-sm text-right text-on-surface font-mono font-medium text-[13px]">$28.20</td><td class="py-space-sm px-space-sm text-right text-on-surface font-mono font-medium text-[13px]">$6.10</td><td class="py-space-sm px-space-sm text-center"><span class="px-space-xs py-0.5 rounded bg-tertiary/10 text-tertiary font-mono text-[11px] font-bold block">[EVIDENCE]</span><span class="text-outline text-[10px] block font-mono mt-0.5">SKF Spec Sheet</span></td><td class="py-space-sm px-space-md text-center"><span class="px-space-xs py-0.5 rounded bg-tertiary/10 text-tertiary font-label-caps text-label-caps uppercase">Low</span></td></tr><tr class="hover:bg-surface-container transition-colors group"><td class="py-space-sm px-space-md pl-space-xl"><div class="flex flex-col"><span class="text-on-surface font-semibold text-body-md group-hover:text-primary text-[14px]">Ti-6Al-4V Torx Flange Fasteners</span><span class="text-outline font-mono text-[12px]">P/N: 842-FAST-M4</span></div></td><td class="py-space-sm px-space-sm text-on-surface-variant font-body-sm text-[13px]">Cold Heading / Roll</td><td class="py-space-sm px-space-sm text-on-surface font-mono text-[13px]">Ti-6Al-4V Grade 5</td><td class="py-space-sm px-space-sm text-right text-on-surface font-semibold font-mono text-[13px]">12</td><td class="py-space-sm px-space-sm text-right text-on-surface font-mono font-medium text-[13px]">$12.60</td><td class="py-space-sm px-space-sm text-right text-on-surface font-mono font-medium text-[13px]">$4.80</td><td class="py-space-sm px-space-sm text-center"><span class="px-space-xs py-0.5 rounded bg-surface-container-highest text-outline font-mono text-[11px] font-bold block">[ASSUMPTION]</span><span class="text-outline text-[10px] block font-mono mt-0.5">Standard Fastener Table</span></td><td class="py-space-sm px-space-md text-center"><span class="px-space-xs py-0.5 rounded bg-tertiary/10 text-tertiary font-label-caps text-label-caps uppercase">Low</span></td></tr></tbody><tfoot><tr class="bg-surface-container text-on-surface font-code-md text-code-md font-bold"><td class="py-space-md px-space-md text-right uppercase tracking-wider text-outline text-[12px]" colspan="4">Direct Subtotals:</td><td class="py-space-md px-space-sm text-right text-secondary font-mono text-[14px]">$279.10</td><td class="py-space-md px-space-sm text-right text-primary font-mono text-[14px]">$203.40</td><td class="py-space-md px-space-md text-center text-tertiary text-[14px]" colspan="2">Unit Total: $482.50</td></tr></tfoot></table>
+</div>
+</div>
+<!-- Volume Breakeven & Parametric Scaling Curve (Vector Dataviz) -->
+<div class="bg-surface-container-low rounded-lg p-space-md flex flex-col space-y-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-[18px]">trending_down</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Volume Cost Breakeven &amp; Scaling Curve</h3>
+<p class="font-code-sm text-code-sm text-outline">Parametric amortization of $38.4k NRE tooling across production tiers</p>
+</div>
+</div>
+<div class="flex items-center gap-space-md">
+<div class="flex items-center gap-space-xs font-code-sm text-code-sm">
+<span class="w-2 h-2 rounded bg-primary"></span>
+<span class="text-on-surface-variant">Unit BOM ($)</span>
+</div>
+<div class="flex items-center gap-space-xs font-code-sm text-code-sm">
+<span class="w-2 h-2 rounded bg-tertiary"></span>
+<span class="text-on-surface-variant">Tooling Amortization</span>
+</div>
+</div>
+</div>
+<!-- Inline SVG Cost Curve Graph -->
+<div class="bg-surface-container-lowest p-space-md rounded relative overflow-hidden">
+<svg class="w-full h-44 text-outline-variant" preserveaspectratio="none" viewbox="0 0 700 200">
+<!-- Gridlines -->
+<line stroke="currentColor" stroke-dasharray="2,4" stroke-opacity="0.3" x1="50" x2="680" y1="20" y2="20"></line>
+<line stroke="currentColor" stroke-dasharray="2,4" stroke-opacity="0.3" x1="50" x2="680" y1="65" y2="65"></line>
+<line stroke="currentColor" stroke-dasharray="2,4" stroke-opacity="0.3" x1="50" x2="680" y1="110" y2="110"></line>
+<line stroke="currentColor" stroke-dasharray="2,4" stroke-opacity="0.3" x1="50" x2="680" y1="155" y2="155"></line>
+<!-- Y Axis Labels -->
+<text fill="#8b919b" font-family="JetBrains Mono" font-size="10" text-anchor="end" x="42" y="24">$800</text>
+<text fill="#8b919b" font-family="JetBrains Mono" font-size="10" text-anchor="end" x="42" y="69">$600</text>
+<text fill="#8b919b" font-family="JetBrains Mono" font-size="10" text-anchor="end" x="42" y="114">$400</text>
+<text fill="#8b919b" font-family="JetBrains Mono" font-size="10" text-anchor="end" x="42" y="159">$200</text>
+<!-- Target Budget Horizontal Threshold ($500) -->
+<line stroke="#ffb4ab" stroke-dasharray="4,4" stroke-width="1.5" x1="50" x2="680" y1="87" y2="87"></line>
+<text fill="#ffb4ab" font-family="JetBrains Mono" font-size="10" text-anchor="end" x="670" y="82">Target Ceiling: $500.00</text>
+<!-- Cost Curve Path -->
+<!-- 100 units ($740, y=34), 250 ($590, y=67), 500 ($525, y=82), 1000 ($482.50, y=91), 2500 ($410, y=108), 5000 ($360, y=119), 10000 ($335, y=125) -->
+<path d="M 80 34 C 180 75, 320 89, 400 91 C 480 94, 570 115, 650 125" fill="none" stroke="#9acbff" stroke-width="2.5"></path>
+<!-- Tooling Amortization Decay Curve -->
+<path d="M 80 48 C 160 110, 260 145, 400 152 C 500 156, 580 158, 650 160" fill="none" stroke="#45dfa4" stroke-dasharray="3,3" stroke-width="1.5"></path>
+<!-- Plot Points with Highlights -->
+<!-- 100 Units -->
+<circle cx="80" cy="34" fill="#9acbff" r="4"></circle>
+<text fill="#e1e2e8" font-family="JetBrains Mono" font-size="10" text-anchor="middle" x="80" y="24">$740.00</text>
+<text fill="#8b919b" font-family="JetBrains Mono" font-size="10" text-anchor="middle" x="80" y="180">100 u/yr</text>
+<!-- 1,000 Units (Active Target Production) -->
+<line stroke="#72d5e2" stroke-opacity="0.8" stroke-width="1.5" x1="400" x2="400" y1="20" y2="165"></line>
+<circle cx="400" cy="91" fill="#72d5e2" r="5"></circle>
+<rect fill="#1d2024" height="20" rx="3" width="120" x="340" y="99"></rect>
+<text fill="#72d5e2" font-family="JetBrains Mono" font-size="11" font-weight="bold" text-anchor="middle" x="400" y="113">$482.50 (Nominal)</text>
+<text fill="#72d5e2" font-family="JetBrains Mono" font-size="10" font-weight="bold" text-anchor="middle" x="400" y="180">1,000 u/yr</text>
+<!-- 10,000 Units -->
+<circle cx="650" cy="125" fill="#9acbff" r="4"></circle>
+<text fill="#e1e2e8" font-family="JetBrains Mono" font-size="10" text-anchor="middle" x="650" y="116">$335.00</text>
+<text fill="#8b919b" font-family="JetBrains Mono" font-size="10" text-anchor="middle" x="650" y="180">10,000 u/yr</text>
+</svg>
+</div>
+<!-- 3-Tier Callout Blocks -->
+<div class="grid grid-cols-3 gap-space-sm pt-space-xs">
+<div class="bg-surface-container p-space-sm rounded flex flex-col">
+<span class="font-label-caps text-label-caps text-outline uppercase">Pilot Production</span>
+<span class="font-code-lg text-code-lg font-bold text-on-surface mt-0.5">$740.00 / unit</span>
+<span class="font-code-sm text-code-sm text-outline">Vol: 100 units | Tooling: $384/u</span>
+</div>
+<div class="bg-surface-container p-space-sm rounded flex flex-col border border-primary/40 bg-surface-container-high">
+<span class="font-label-caps text-label-caps text-secondary uppercase font-semibold">Base Production Run</span>
+<span class="font-code-lg text-code-lg font-bold text-primary mt-0.5">$482.50 / unit</span>
+<span class="font-code-sm text-code-sm text-on-surface-variant">Vol: 1,000 units | Tooling: $38.4/u</span>
+</div>
+<div class="bg-surface-container p-space-sm rounded flex flex-col">
+<span class="font-label-caps text-label-caps text-outline uppercase">High-Rate Scale</span>
+<span class="font-code-lg text-code-lg font-bold text-tertiary mt-0.5">$335.00 / unit</span>
+<span class="font-code-sm text-code-sm text-outline">Vol: 10,000 units | Tooling: $3.84/u</span>
+</div>
+</div>
+</div>
+<!-- Sourcing & Supply Chain Sensitivity Callout -->
+<div class="bg-surface-container-low rounded-lg p-space-md flex flex-col space-y-space-sm"><div class="flex items-center justify-between"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-error text-[18px]">warning</span><h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Critical Materials &amp; Supply Chain Risk Matrix</h3><span class="px-space-xs py-0.5 rounded bg-surface-container-high text-outline font-mono text-[10px]">DEMO DATASET</span></div><span class="px-space-xs py-0.5 rounded bg-error-container/30 text-error font-code-sm text-code-sm font-semibold">1 High-Risk Dependency</span></div><div class="p-space-sm rounded bg-surface-container flex items-start gap-space-md"><div class="w-8 h-8 rounded bg-error-container/20 flex items-center justify-center shrink-0 mt-0.5 text-error"><span class="material-symbols-outlined text-[18px]">crisis_alert</span></div><div class="flex flex-col space-y-1 min-w-0"><div class="flex items-center gap-space-sm flex-wrap"><span class="font-headline-sm text-headline-sm text-on-surface font-semibold">NdFeB N48SH Magnetics Sourcing Exposure</span><span class="font-code-sm text-code-sm text-error font-mono font-bold">Index +18.4% 90d</span><span class="px-space-xs py-0 rounded bg-error-container/30 text-error font-mono text-[10px] font-bold">[AI-PROPOSED MITIGATION]</span></div><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed text-[12px]">Global export restrictions and raw Dysprosium pricing fluctuations impact line item <code class="font-code-sm text-code-sm text-primary">842-MAG-018</code>. Recommended mitigations: Lock 12-month forward contract with qualified secondary supplier (Shin-Etsu / Vacuumschmelze) or finalize validation of Dy-free heavy rare-earth grain boundary diffusion grades.</p></div></div></div>
+</section>
+<!-- RIGHT COLUMN: Executive Engineering Dossier & Report Preview (5 of 12 cols = 41.7%) -->
+<section class="xl:col-span-5 flex flex-col space-y-gutter">
+<!-- Dossier Metadata Card -->
+<div class="bg-surface-container-low rounded-lg p-space-md flex flex-col space-y-space-md">
+<div class="flex items-start justify-between"><div class="flex flex-col"><div class="flex items-center gap-space-xs font-code-sm text-code-sm text-primary font-bold"><span class="material-symbols-outlined text-[14px]">article</span>DOCUMENT CONTROL: REBUILD-PRJ842-DOSSIER-V1.4</div><h2 class="font-headline-md text-headline-md text-on-surface font-semibold mt-space-xs">Engineering Decision Dossier &amp; Review Packet</h2><span class="font-body-sm text-body-sm text-outline">Programmatic synthesis • Demonstration Data Package • Real-time FEA &amp; BOM telemetry</span></div><span class="px-space-sm py-0.5 rounded bg-error-container/30 text-error font-code-sm text-code-sm font-semibold tracking-wide">PRE-DECISIONAL R&amp;D INTELLIGENCE — REQUIRES PE SIGN-OFF</span></div>
+<div class="grid grid-cols-2 gap-space-sm font-code-sm text-code-sm">
+<div class="flex flex-col p-space-xs bg-surface-container rounded">
+<span class="text-outline font-label-caps text-label-caps uppercase">Author / Systems Lead</span>
+<span class="text-on-surface font-medium mt-0.5">Dr. K. Vance (RE:BUILD)</span>
+</div>
+<div class="flex flex-col p-space-xs bg-surface-container rounded">
+<span class="text-outline font-label-caps text-label-caps uppercase">Review Board</span>
+<span class="text-on-surface font-medium mt-0.5">R&amp;D Technical Committee</span>
+</div>
+<div class="flex flex-col p-space-xs bg-surface-container rounded">
+<span class="text-outline font-label-caps text-label-caps uppercase">Timestamp</span>
+<span class="text-on-surface font-medium mt-0.5">2025-05-18 14:22:09 UTC</span>
+</div>
+<div class="flex flex-col p-space-xs bg-surface-container rounded">
+<span class="text-outline font-label-caps text-label-caps uppercase">Document Hash</span>
+<span class="text-secondary font-mono text-[9px] truncate mt-0.5">SHA256: 9b2d8f4c...71ae</span>
+</div>
+</div>
+</div>
+<!-- Interactive Paginated Report Stage -->
+<div class="bg-surface-container-low rounded-lg p-space-md flex flex-col space-y-space-md">
+<!-- Document Page Selector & Controls -->
+<div class="flex items-center justify-between pb-space-xs">
+<div class="flex items-center gap-space-xs">
+<button class="w-7 h-7 rounded bg-surface-container hover:bg-surface-container-high flex items-center justify-center text-outline hover:text-on-surface transition-colors" id="prevPageBtn">
+<span class="material-symbols-outlined text-[16px]">chevron_left</span>
+</button>
+<span class="font-code-sm text-code-sm text-on-surface px-space-xs" id="pageIndicator">Section 1 of 5</span>
+<button class="w-7 h-7 rounded bg-surface-container hover:bg-surface-container-high flex items-center justify-center text-outline hover:text-on-surface transition-colors" id="nextPageBtn">
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</button>
+</div>
+<div class="flex items-center gap-space-xs">
+<button class="w-7 h-7 rounded bg-surface-container hover:bg-surface-container-high flex items-center justify-center text-outline hover:text-on-surface" id="zoomInBtn">
+<span class="material-symbols-outlined text-[16px]">zoom_in</span>
+</button>
+<button class="w-7 h-7 rounded bg-surface-container hover:bg-surface-container-high flex items-center justify-center text-outline hover:text-on-surface" id="fullscreenBtn">
+<span class="material-symbols-outlined text-[16px]">fullscreen</span>
+</button>
+</div>
+</div>
+<!-- Rendered Document Sheet Container (Authentic Technical Specification Look) -->
+<div class="bg-surface-container-lowest p-space-lg rounded min-h-[460px] flex flex-col justify-between shadow-inner relative overflow-hidden text-on-surface font-body-sm text-body-sm leading-relaxed transition-all" id="reportSheet">
+<!-- Watermark / Stamp Decorator -->
+<div class="absolute right-4 top-4 pointer-events-none opacity-20">
+<span class="font-code-lg text-[48px] font-bold text-outline uppercase tracking-widest -rotate-12 block select-none">REV 1.4</span>
+</div>
+<!-- Section 1 Content (Default Active) -->
+<div class="space-y-space-md" id="sectionContent"><div class="flex items-center justify-between pb-space-xs border-b border-surface-container-high"><div><span class="font-label-caps text-label-caps text-primary uppercase font-bold tracking-wider">SECTION 1.0</span><h4 class="font-headline-md text-headline-md text-on-surface font-bold">Executive Engineering Summary &amp; Requirements Matrix</h4></div><span class="font-code-sm text-code-sm text-outline">Page 01 / 18 • Demo Model</span></div><p class="text-on-surface-variant text-[13px] leading-relaxed">The high-power planetary actuator (<strong class="text-on-surface">PRJ-842</strong>) architecture has satisfied all prime specifications mandated by Project Brief REQ-01 through REQ-18 without requirement waivers. Continuous torque ceiling is verified at 124.6 Nm against the 115 Nm baseline target. Data shown is generated for demonstration and parametric review purposes.</p><div class="rounded bg-surface-container p-space-sm"><div class="flex items-center justify-between px-space-xs py-space-xs"><span class="font-label-caps text-label-caps text-outline uppercase tracking-wider">Requirements Verification Compliance</span><span class="text-[11px] font-mono text-secondary-fixed-dim">[EVIDENCE-BACKED FEA]</span></div><table class="w-full text-left font-code-sm text-[12px]"><thead><tr class="text-outline border-b border-surface-container-high"><th class="p-1.5">Req ID</th><th class="p-1.5">Parameter</th><th class="p-1.5">Target Spec</th><th class="p-1.5">Sim / Measured</th><th class="p-1.5 text-center">Provenance</th><th class="p-1.5 text-center">Status</th></tr></thead><tbody class="divide-y divide-surface-container-high/40"><tr><td class="p-1.5 text-primary font-bold">REQ-01</td><td class="p-1.5 text-on-surface font-medium">Continuous Torque</td><td class="p-1.5 text-outline">≥ 115.0 Nm</td><td class="p-1.5 text-on-surface font-bold font-mono">124.6 Nm</td><td class="p-1.5 text-center"><span class="px-1 rounded bg-tertiary/10 text-tertiary text-[10px] font-bold">[EVIDENCE]</span></td><td class="p-1.5 text-center"><span class="text-tertiary font-bold">PASS</span></td></tr><tr><td class="p-1.5 text-primary font-bold">REQ-04</td><td class="p-1.5 text-on-surface font-medium">Thermal Threshold</td><td class="p-1.5 text-outline">≤ 95.0 °C</td><td class="p-1.5 text-on-surface font-bold font-mono">78.4 °C (FEA)</td><td class="p-1.5 text-center"><span class="px-1 rounded bg-secondary-container/20 text-secondary text-[10px] font-bold">[INFERENCE]</span></td><td class="p-1.5 text-center"><span class="text-tertiary font-bold">PASS</span></td></tr><tr><td class="p-1.5 text-primary font-bold">REQ-08</td><td class="p-1.5 text-on-surface font-medium">Backlash Limit</td><td class="p-1.5 text-outline">≤ 1.50 arcmin</td><td class="p-1.5 text-on-surface font-bold font-mono">0.82 arcmin</td><td class="p-1.5 text-center"><span class="px-1 rounded bg-tertiary/10 text-tertiary text-[10px] font-bold">[EVIDENCE]</span></td><td class="p-1.5 text-center"><span class="text-tertiary font-bold">PASS</span></td></tr><tr><td class="p-1.5 text-primary font-bold">REQ-12</td><td class="p-1.5 text-on-surface font-medium">Production BOM Target</td><td class="p-1.5 text-outline">≤ $500.00</td><td class="p-1.5 text-on-surface font-bold font-mono">$482.50</td><td class="p-1.5 text-center"><span class="px-1 rounded bg-secondary-container/20 text-secondary text-[10px] font-bold">[ESTIMATE]</span></td><td class="p-1.5 text-center"><span class="text-tertiary font-bold">PASS</span></td></tr></tbody></table></div><div class="grid grid-cols-2 gap-space-sm text-body-sm text-on-surface-variant"><div class="p-space-sm rounded bg-surface-container"><span class="font-label-caps text-label-caps text-secondary uppercase block font-semibold mb-1">Kinematic Assessment</span>Planetary sun-carrier reduction stage operates at 3.8:1 with AGMA Class 11 tooth finishing. Backlash conforms strictly within precision servo bounds.</div><div class="p-space-sm rounded bg-surface-container"><span class="font-label-caps text-label-caps text-tertiary uppercase block font-semibold mb-1">Thermal Dissipation</span>Dual forced-air heat paths with convective housing fins maintain motor winding temperature delta below +45K at continuous 100% duty cycle.</div></div></div>
+<!-- Bottom Signature / Professional Engineer Stamp Placeholder -->
+<div class="mt-space-md pt-space-xs border-t border-surface-container-high flex flex-col md:flex-row items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-sm"><div class="w-12 h-12 rounded border border-dashed border-error flex flex-col items-center justify-center p-1 text-center bg-error-container/20"><span class="material-symbols-outlined text-error text-[18px]">pending</span><span class="font-code-sm text-[8px] text-error leading-tight font-bold uppercase">PE PENDING</span></div><div class="flex flex-col"><span class="font-label-caps text-label-caps text-outline uppercase">Epistemic Classification</span><span class="font-code-sm text-[12px] text-on-surface font-medium">Pre-Decisional R&amp;D Intelligence • Not Certified PE Stamp</span><span class="font-code-sm text-[10px] text-secondary flex items-center gap-1 mt-0.5"><span class="w-1.5 h-1.5 rounded-full bg-secondary-fixed-dim"></span>Algorithmic synthesis awaiting formal professional engineer review</span></div></div>
+<!-- Page Quick Switch Buttons -->
+<div class="flex items-center gap-1">
+<button class="sec-btn w-6 h-6 rounded bg-primary text-on-primary font-code-sm text-code-sm font-bold" onclick="renderSection(1)">1</button>
+<button class="sec-btn w-6 h-6 rounded bg-surface-container text-outline hover:text-on-surface font-code-sm text-code-sm" onclick="renderSection(2)">2</button>
+<button class="sec-btn w-6 h-6 rounded bg-surface-container text-outline hover:text-on-surface font-code-sm text-code-sm" onclick="renderSection(3)">3</button>
+<button class="sec-btn w-6 h-6 rounded bg-surface-container text-outline hover:text-on-surface font-code-sm text-code-sm" onclick="renderSection(4)">4</button>
+<button class="sec-btn w-6 h-6 rounded bg-surface-container text-outline hover:text-on-surface font-code-sm text-code-sm" onclick="renderSection(5)">5</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Export Controls & Artifact Manifest -->
+<div class="bg-surface-container-low rounded-lg p-space-md flex flex-col space-y-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">archive</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Engineering Decision Package Manifest</h3>
+<p class="font-code-sm text-code-sm text-outline">Select export deliverables for bundle compilation</p>
+</div>
+</div>
+<span class="font-code-sm text-code-sm text-outline">Bundle Size: ~48.2 MB</span>
+</div>
+<div class="flex flex-col space-y-space-xs font-code-sm text-code-sm">
+<!-- Item 1: Complete Dossier -->
+<label class="flex items-center justify-between p-space-sm rounded bg-surface-container hover:bg-surface-container-high transition-colors cursor-pointer select-none">
+<div class="flex items-center gap-space-sm min-w-0">
+<input checked="" class="w-4 h-4 accent-primary rounded bg-surface-container-lowest" type="checkbox"/>
+<div class="flex flex-col min-w-0">
+<span class="text-on-surface font-medium truncate">Comprehensive Engineering Dossier (.PDF)</span>
+<span class="text-outline font-body-sm text-[10px]">18-page vector document with kinematic graphs &amp; thermal contour maps</span>
+</div>
+</div>
+<span class="text-outline shrink-0">14.2 MB</span>
+</label>
+<!-- Item 2: CAD Artifacts -->
+<label class="flex items-center justify-between p-space-sm rounded bg-surface-container hover:bg-surface-container-high transition-colors cursor-pointer select-none">
+<div class="flex items-center gap-space-sm min-w-0">
+<input checked="" class="w-4 h-4 accent-primary rounded bg-surface-container-lowest" type="checkbox"/>
+<div class="flex flex-col min-w-0">
+<span class="text-on-surface font-medium truncate">Native &amp; Neutral 3D CAD (.STEP AP242 / .IGES)</span>
+<span class="text-outline font-body-sm text-[10px]">Full assembly tree with geometric dimensions &amp; GD&amp;T PMI layers</span>
+</div>
+</div>
+<span class="text-outline shrink-0">31.4 MB</span>
+</label>
+<!-- Item 3: Raw Telemetry & BOM -->
+<label class="flex items-center justify-between p-space-sm rounded bg-surface-container hover:bg-surface-container-high transition-colors cursor-pointer select-none">
+<div class="flex items-center gap-space-sm min-w-0">
+<input checked="" class="w-4 h-4 accent-primary rounded bg-surface-container-lowest" type="checkbox"/>
+<div class="flex flex-col min-w-0">
+<span class="text-on-surface font-medium truncate">Parametric Cost Model &amp; BOM (.CSV / .XLSX)</span>
+<span class="text-outline font-body-sm text-[10px]">Detailed manufacturing cycle times, tooling NRE &amp; quotes</span>
+</div>
+</div>
+<span class="text-outline shrink-0">1.8 MB</span>
+</label>
+<!-- Item 4: Technical Evidence Appendix -->
+<label class="flex items-center justify-between p-space-sm rounded bg-surface-container hover:bg-surface-container-high transition-colors cursor-pointer select-none">
+<div class="flex items-center gap-space-sm min-w-0">
+<input checked="" class="w-4 h-4 accent-primary rounded bg-surface-container-lowest" type="checkbox"/>
+<div class="flex flex-col min-w-0">
+<span class="text-on-surface font-medium truncate">DIN / AGMA Evidence &amp; FEA Citation Appendix</span>
+<span class="text-outline font-body-sm text-[10px]">Material mill test reports, thermal dynamometer test logs</span>
+</div>
+</div>
+<span class="text-outline shrink-0">0.8 MB</span>
+</label>
+</div>
+<div class="pt-space-xs flex items-center justify-between">
+<div class="flex items-center gap-space-xs text-outline font-code-sm text-code-sm">
+<span class="material-symbols-outlined text-[14px]">lock</span>
+<span>AES-256 Package Encryption Active</span>
+</div>
+<button class="px-space-md py-1 rounded bg-surface-container hover:bg-surface-container-high text-on-surface font-code-sm text-code-sm flex items-center gap-space-xs transition-colors" id="directPrintBtn" type="button">
+<span class="material-symbols-outlined text-[14px]">print</span>
+<span>Direct Print</span>
+</button>
+</div>
+</div>
+</section>
+</div>
+<!-- Interactive Report Pagination JavaScript -->
+<script>
+    const sections = [
+      {
+        id: 1,
+        title: "Executive Engineering Summary & Requirements Matrix",
+        page: "Page 01 / 18",
+        content: `
+          <div class="flex items-center justify-between pb-space-xs border-b border-surface-container-high">
+            <div>
+              <span class="font-label-caps text-label-caps text-primary uppercase font-bold tracking-wider">SECTION 1.0</span>
+              <h4 class="font-headline-md text-headline-md text-on-surface font-bold">Executive Engineering Summary & Requirements Matrix</h4>
+            </div>
+            <span class="font-code-sm text-code-sm text-outline">Page 01 / 18</span>
+          </div>
+          <p class="text-on-surface-variant leading-relaxed">
+            The high-power planetary actuator (<strong class="text-on-surface">PRJ-842</strong>) architecture has satisfied all prime specifications mandated by Project Brief REQ-01 through REQ-18 without requirement waivers. Continuous torque ceiling is verified at 124.6 Nm against the 115 Nm baseline target.
+          </p>
+          <div class="rounded bg-surface-container p-space-xs">
+            <div class="font-label-caps text-label-caps text-outline uppercase px-space-xs py-space-xs tracking-wider">Requirements Verification Compliance</div>
+            <table class="w-full text-left font-code-sm text-code-sm">
+              <thead>
+                <tr class="text-outline border-b border-surface-container-high">
+                  <th class="p-1">Req ID</th>
+                  <th class="p-1">Parameter</th>
+                  <th class="p-1">Target Spec</th>
+                  <th class="p-1">Sim / Measured</th>
+                  <th class="p-1 text-center">Status</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-surface-container-high/40">
+                <tr><td class="p-1 text-primary">REQ-01</td><td class="p-1 text-on-surface">Continuous Torque</td><td class="p-1 text-outline">&ge; 115.0 Nm</td><td class="p-1 text-on-surface font-bold">124.6 Nm</td><td class="p-1 text-center"><span class="text-tertiary font-bold">PASS</span></td></tr>
+                <tr><td class="p-1 text-primary">REQ-04</td><td class="p-1 text-on-surface">Thermal Threshold</td><td class="p-1 text-outline">&le; 95.0 °C</td><td class="p-1 text-on-surface font-bold">78.4 °C (FEA)</td><td class="p-1 text-center"><span class="text-tertiary font-bold">PASS</span></td></tr>
+                <tr><td class="p-1 text-primary">REQ-08</td><td class="p-1 text-on-surface">Backlash Limit</td><td class="p-1 text-outline">&le; 1.50 arcmin</td><td class="p-1 text-on-surface font-bold">0.82 arcmin</td><td class="p-1 text-center"><span class="text-tertiary font-bold">PASS</span></td></tr>
+                <tr><td class="p-1 text-primary">REQ-12</td><td class="p-1 text-on-surface">Production BOM Target</td><td class="p-1 text-outline">&le; $500.00</td><td class="p-1 text-on-surface font-bold">$482.50</td><td class="p-1 text-center"><span class="text-tertiary font-bold">PASS</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="grid grid-cols-2 gap-space-sm text-body-sm text-on-surface-variant">
+            <div class="p-space-xs rounded bg-surface-container">
+              <span class="font-label-caps text-label-caps text-secondary uppercase block">Kinematic Assessment</span>
+              Planetary sun-carrier reduction stage operates at 3.8:1 with AGMA Class 11 tooth finishing. Backlash remains well within aerospace servo bounds.
+            </div>
+            <div class="p-space-xs rounded bg-surface-container">
+              <span class="font-label-caps text-label-caps text-tertiary uppercase block">Thermal Dissipation</span>
+              Dual forced-air heat paths with convective housing fins maintain motor winding delta below +45K at full 100% duty cycle rating.
+            </div>
+          </div>
+        `
+      },
+      {
+        id: 2,
+        title: "Selected Architecture & Kinematic Calculations",
+        page: "Page 05 / 18",
+        content: `
+          <div class="flex items-center justify-between pb-space-xs border-b border-surface-container-high">
+            <div>
+              <span class="font-label-caps text-label-caps text-primary uppercase font-bold tracking-wider">SECTION 2.0</span>
+              <h4 class="font-headline-md text-headline-md text-on-surface font-bold">Selected Architecture & Kinematic Calculations</h4>
+            </div>
+            <span class="font-code-sm text-code-sm text-outline">Page 05 / 18</span>
+          </div>
+          <p class="text-on-surface-variant leading-relaxed">
+            Kinematic modeling validates tooth contact stresses across full operational envelope. The sun-to-planet mesh load sharing factor is mathematically derived as $K_\\gamma = 1.08$, guaranteeing minimum fatigue life of 12,500 continuous operation hours.
+          </p>
+          <div class="p-space-sm rounded bg-surface-container space-y-space-xs font-code-sm text-code-sm">
+            <div class="flex justify-between text-outline">
+              <span>Overall Planetary Ratio (i):</span>
+              <span class="text-on-surface font-bold">3.800 : 1.000</span>
+            </div>
+            <div class="flex justify-between text-outline">
+              <span>Peak Instantaneous Torque:</span>
+              <span class="text-secondary font-bold">245.0 Nm (at 180A peak)</span>
+            </div>
+            <div class="flex justify-between text-outline">
+              <span>Max No-Load Rotor Angular Velocity:</span>
+              <span class="text-on-surface font-bold">6,200 RPM</span>
+            </div>
+            <div class="flex justify-between text-outline">
+              <span>Gear Mesh Efficiency (ISO 14179-1):</span>
+              <span class="text-tertiary font-bold">98.2%</span>
+            </div>
+          </div>
+          <div class="p-space-xs rounded bg-surface-container text-body-sm text-on-surface-variant">
+            <span class="font-label-caps text-label-caps text-primary uppercase block">Thermal Boundary Equilibrium</span>
+            Coupled FEA simulations show hot-spot peak of 78.4°C localized to Phase-B stator winding heads under continuous 45°C ambient soak testing.
+          </div>
+        `
+      },
+      {
+        id: 3,
+        title: "Component Specification & Manufacturing Feasibility",
+        page: "Page 09 / 18",
+        content: `
+          <div class="flex items-center justify-between pb-space-xs border-b border-surface-container-high">
+            <div>
+              <span class="font-label-caps text-label-caps text-primary uppercase font-bold tracking-wider">SECTION 3.0</span>
+              <h4 class="font-headline-md text-headline-md text-on-surface font-bold">Component Specification & Manufacturing Feasibility</h4>
+            </div>
+            <span class="font-code-sm text-code-sm text-outline">Page 09 / 18</span>
+          </div>
+          <p class="text-on-surface-variant leading-relaxed">
+            All 14 BOM items have completed preliminary Design for Manufacturing and Assembly (DFMA) reviews. Overall Technology Readiness Level is formally categorized as <strong>TRL 6</strong> (System prototype demonstration in an operational environment).
+          </p>
+          <div class="grid grid-cols-2 gap-space-sm font-code-sm text-code-sm">
+            <div class="bg-surface-container p-space-xs rounded">
+              <span class="text-outline font-label-caps text-label-caps uppercase block">Stamping Feasibility</span>
+              <span class="text-tertiary font-bold">TRL 7 - Production Ready</span>
+              <p class="text-on-surface-variant text-[10px] mt-1">NO20 electrical steel strip tool verified for 2M stroke lifespan.</p>
+            </div>
+            <div class="bg-surface-container p-space-xs rounded">
+              <span class="text-outline font-label-caps text-label-caps uppercase block">Inverter SMT Assembly</span>
+              <span class="text-tertiary font-bold">TRL 6 - Qualified</span>
+              <p class="text-on-surface-variant text-[10px] mt-1">IPC-A-610 Class 3 compliant automated optical inspection validated.</p>
+            </div>
+          </div>
+          <div class="p-space-xs rounded bg-surface-container text-body-sm text-on-surface-variant">
+            <span class="font-label-caps text-label-caps text-outline uppercase block">Tooling & Fixturing Lead Times</span>
+            Total tooling procurement period is 6 weeks critical path driven by the internal spline broaching mandrels.
+          </div>
+        `
+      },
+      {
+        id: 4,
+        title: "Evidence Traceability Index",
+        page: "Page 14 / 18",
+        content: `
+          <div class="flex items-center justify-between pb-space-xs border-b border-surface-container-high">
+            <div>
+              <span class="font-label-caps text-label-caps text-primary uppercase font-bold tracking-wider">SECTION 4.0</span>
+              <h4 class="font-headline-md text-headline-md text-on-surface font-bold">Evidence Traceability Index & Standards Registry</h4>
+            </div>
+            <span class="font-code-sm text-code-sm text-outline">Page 14 / 18</span>
+          </div>
+          <p class="text-on-surface-variant leading-relaxed">
+            Every simulation coefficient and thermal constant is cryptographically linked to physical test evidence logs and certified international standards.
+          </p>
+          <div class="space-y-space-xs font-code-sm text-code-sm">
+            <div class="p-space-xs rounded bg-surface-container flex items-center justify-between">
+              <div>
+                <span class="text-primary font-bold">DIN 3990 / ISO 6336</span>
+                <span class="text-outline text-[10px] block">Calculation of load capacity of spur and helical gears</span>
+              </div>
+              <span class="text-tertiary font-mono text-[10px]">VERIFIED [EVID-094]</span>
+            </div>
+            <div class="p-space-xs rounded bg-surface-container flex items-center justify-between">
+              <div>
+                <span class="text-primary font-bold">ASTM E8/E8M-21</span>
+                <span class="text-outline text-[10px] block">Standard Test Methods for Tension Testing of Metallic Materials</span>
+              </div>
+              <span class="text-tertiary font-mono text-[10px]">VERIFIED [EVID-118]</span>
+            </div>
+            <div class="p-space-xs rounded bg-surface-container flex items-center justify-between">
+              <div>
+                <span class="text-primary font-bold">MIL-STD-810H Method 514.8</span>
+                <span class="text-outline text-[10px] block">Vibration endurance random profile spectral power density</span>
+              </div>
+              <span class="text-tertiary font-mono text-[10px]">VERIFIED [EVID-205]</span>
+            </div>
+          </div>
+        `
+      },
+      {
+        id: 5,
+        title: "Engineering Disclaimer & Sign-off Block",
+        page: "Page 18 / 18",
+        content: `
+          <div class="flex items-center justify-between pb-space-xs border-b border-surface-container-high">
+            <div>
+              <span class="font-label-caps text-label-caps text-primary uppercase font-bold tracking-wider">SECTION 5.0</span>
+              <h4 class="font-headline-md text-headline-md text-on-surface font-bold">Engineering Disclaimer & Technical Sign-off</h4>
+            </div>
+            <span class="font-code-sm text-code-sm text-outline">Page 18 / 18</span>
+          </div>
+          <div class="p-space-sm rounded bg-surface-container border border-outline-variant/40 space-y-space-xs">
+            <span class="font-label-caps text-label-caps text-outline uppercase font-bold">Pre-Decisional Engineering Disclaimer</span>
+            <p class="font-body-sm text-[11px] text-on-surface-variant leading-normal">
+              This technical document has been programmatically compiled by the RE:BUILD Intelligence Engine and checked by internal engineering staff. Unless explicitly accompanied by a physical embossed or cryptographically sealed state PE licensure stamp, these calculation models represent predictive research & development estimates. Final production tool release requires formal Stage-Gate 4 sign-off.
+            </p>
+          </div>
+          <div class="grid grid-cols-2 gap-space-sm pt-space-xs font-code-sm text-code-sm">
+            <div class="p-space-xs rounded bg-surface-container flex flex-col justify-between">
+              <span class="text-outline font-label-caps text-label-caps uppercase">R&D Lead Certification</span>
+              <span class="text-on-surface font-bold mt-2">Dr. Kimberly Vance, Ph.D., PE</span>
+              <span class="text-tertiary text-[10px]">Status: APPROVED & SIGNED</span>
+            </div>
+            <div class="p-space-xs rounded bg-surface-container flex flex-col justify-between">
+              <span class="text-outline font-label-caps text-label-caps uppercase">Manufacturing Reviewer</span>
+              <span class="text-on-surface font-bold mt-2">Marcus Chen, VP Manufacturing</span>
+              <span class="text-tertiary text-[10px]">Status: CONCURRED</span>
+            </div>
+          </div>
+        `
+      }
+    ];
+
+    let currentSectionIdx = 0;
+
+    function renderSection(sectionNum) {
+      currentSectionIdx = sectionNum - 1;
+      const sec = sections[currentSectionIdx];
+      const container = document.getElementById('sectionContent');
+      if (container) {
+        container.innerHTML = sec.content;
+      }
+      
+      const indicator = document.getElementById('pageIndicator');
+      if (indicator) {
+        indicator.textContent = `Section ${sec.id} of 5`;
+      }
+
+      // Update button styling
+      const buttons = document.querySelectorAll('.sec-btn');
+      buttons.forEach((btn, idx) => {
+        if (idx === currentSectionIdx) {
+          btn.className = 'sec-btn w-6 h-6 rounded bg-primary text-on-primary font-code-sm text-code-sm font-bold';
+        } else {
+          btn.className = 'sec-btn w-6 h-6 rounded bg-surface-container text-outline hover:text-on-surface font-code-sm text-code-sm';
+        }
+      });
+    }
+
+    document.getElementById('prevPageBtn')?.addEventListener('click', () => {
+      if (currentSectionIdx > 0) {
+        renderSection(currentSectionIdx);
+      }
+    });
+
+    document.getElementById('nextPageBtn')?.addEventListener('click', () => {
+      if (currentSectionIdx < sections.length - 1) {
+        renderSection(currentSectionIdx + 2);
+      }
+    });
+
+    // Feedback alert on bundle download
+    document.getElementById('downloadBundleBtn')?.addEventListener('click', () => {
+      const btn = document.getElementById('downloadBundleBtn');
+      const originalText = btn.innerHTML;
+      btn.innerHTML = `<span class="material-symbols-outlined text-[18px] animate-spin">sync</span><span>Assembling 48.2 MB Package...</span>`;
+      btn.classList.add('opacity-80');
+      setTimeout(() => {
+        btn.innerHTML = `<span class="material-symbols-outlined text-[18px] text-tertiary">check</span><span>Bundle Dispatched (.ZIP)</span>`;
+        setTimeout(() => {
+          btn.innerHTML = originalText;
+          btn.classList.remove('opacity-80');
+        }, 3000);
+      }, 1200);
+    });
+
+    // Direct print handler
+    document.getElementById('directPrintBtn')?.addEventListener('click', () => {
+      window.print();
+    });
+  </script>
+</div></main></div></body></html>
